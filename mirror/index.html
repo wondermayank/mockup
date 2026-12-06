@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magic Mirror - Wondermayank Mockup</title>
+<meta name="description" content="A real looking magic mirror with warm and cool lights. Press the button and it turns into your photo.">
+<meta name="theme-color" content="#573AFC">
+<link rel="canonical" href="https://mockup.wondermayank.in/mirror">
+<meta property="og:title" content="Magic Mirror">
+<meta property="og:image" content="https://mockup.wondermayank.in/mirror/og-image.png">
+<meta property="og:url" content="https://mockup.wondermayank.in/mirror">
+<link rel="icon" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<style>
+:root{color-scheme:light;--canvas:#F4F1FC;--deep:#ECE6FB;--surface:#FAF8FE;--ink:#2B2640;--body:#5C5575;--muted:#6B6485;--line:rgba(43,38,64,.08);--line2:rgba(43,38,64,.16);--primary:#573AFC;--active:#4527E0;--soft:#E4DEFF;--on:#fff;--cl:rgba(255,255,255,.9);--cd:rgba(120,108,180,.5)}
+:root[data-theme=dark]{color-scheme:dark;--canvas:#1A1730;--deep:#15122A;--surface:#221D3C;--ink:#F1EEFB;--body:#C7C0E0;--muted:#8E86AC;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.16);--primary:#9A7AFB;--active:#B196FB;--soft:#2E2650;--on:#1A1730;--cl:rgba(255,255,255,.05);--cd:rgba(0,0,0,.55)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--body);font:400 15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);line-height:1.15}a{color:inherit;text-decoration:none}
+[hidden]{display:none!important}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+header{position:sticky;top:0;z-index:20;height:76px;background:color-mix(in srgb,var(--canvas) 80%,transparent);backdrop-filter:blur(16px) saturate(1.5);border-bottom:1px solid var(--line);transition:transform .25s}
+header.off{transform:translateY(-100%)}
+header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{display:flex;gap:10px;align-items:center}.brand img{width:32px;height:32px}
+.brand b{display:block;color:var(--ink);font-size:17px}.brand b i{font-style:normal;color:var(--primary)}.brand small{display:block;font-size:11.5px;color:var(--muted)}
+nav{display:flex;gap:8px}
+.hb{min-width:44px;height:44px;border-radius:999px;border:0;background:var(--surface);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 12px;font:600 13px Inter,sans-serif;cursor:pointer;box-shadow:4px 4px 10px var(--cd),-4px -4px 10px var(--cl)}
+.hb span{display:none}@media(min-width:1024px){.hb span{display:inline}}
+#menu{position:fixed;top:76px;right:0;left:0;z-index:19;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 32px;display:grid}
+#menu a{min-height:44px;display:flex;align-items:center}
+@media(min-width:1100px){#menu{left:auto;width:260px;right:24px;border-radius:20px}}
+@media(max-width:1023px){.h-lg{display:none}}@media(max-width:639px){header{height:68px}#menu{top:68px}.h-md,.brand small{display:none}.wrap{padding:0 20px}}
+@media(max-width:519px){.brand div{display:none}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(34px,5vw,56px)}.hero h1 em,h2 em{font-style:normal;color:var(--primary)}
+.hero p{font-size:18px;margin:16px 0 24px}
+.shot{background:var(--surface);padding:12px;border-radius:28px;box-shadow:10px 10px 24px var(--cd),-10px -10px 24px var(--cl)}.shot img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:20px}
+.stats{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}.stat{background:var(--surface);border-radius:16px;padding:10px 18px;border:1px solid var(--line)}.stat b{display:block;color:var(--primary);font-size:24px}
+@media(max-width:899px){.hero{grid-template-columns:1fr;text-align:center}.hero .row,.stats{justify-content:center}}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{min-height:46px;border-radius:999px;border:0;padding:0 22px;font:600 15px Inter,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;background:var(--surface);color:var(--ink);box-shadow:4px 4px 10px var(--cd),-4px -4px 10px var(--cl);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.95)}.btn.p{background:var(--primary);color:var(--on)}
+.sec{padding:56px 0}.alt{background:var(--deep)}.sec h2{font-size:clamp(26px,3.5vw,38px);margin-bottom:8px}
+.studio{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
+.card{background:var(--surface);border-radius:28px;box-shadow:6px 6px 14px var(--cd),-6px -6px 14px var(--cl)}
+.stage{position:sticky;top:12px;overflow:hidden;height:min(640px,78vh);background:radial-gradient(circle at 50% 38%,var(--surface),var(--deep))}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.stage.open canvas{cursor:crosshair}
+.hud{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#hint{position:absolute;top:14px;left:16px;right:16px;text-align:center;font-weight:600;color:var(--ink);pointer-events:none}
+#note{position:absolute;left:50%;transform:translateX(-50%);bottom:76px;width:min(340px,90%);padding:14px 18px;text-align:center;color:var(--ink);overflow-wrap:anywhere}
+.panel{padding:24px;min-width:0}
+.panel h3{font-size:13px;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}.panel h3:first-child{margin-top:0}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line2);background:var(--surface);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--soft);border-color:var(--primary);color:var(--active)}
+.sw{width:36px;height:36px;border-radius:50%;border:2px solid var(--line2);cursor:pointer}.sw[aria-pressed=true]{outline:3px solid var(--primary);outline-offset:2px}
+input[type=text],textarea{width:100%;min-height:52px;border-radius:20px;border:1.5px solid var(--line2);background:var(--deep);color:var(--ink);font:400 15px Inter,sans-serif;padding:14px 18px;margin-bottom:10px}
+textarea{min-height:90px;resize:vertical}
+.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+@media(max-width:899px){.studio{grid-template-columns:1fr}.stage{position:relative;top:0;height:70vh;min-height:420px}}
+details{background:var(--surface);border-radius:20px;padding:14px 20px;margin-top:12px}summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:28px}
+footer{background:var(--surface);border-top:1px solid var(--line);padding-top:64px}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px}
+.fg h3{font-size:18px;margin-bottom:8px}.fg li{list-style:none}.fg li a,.bb a{display:inline-flex;align-items:center;min-height:44px}.fg a:hover{color:var(--primary)}
+.fmark{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;color:var(--ink)}.fmark img{width:36px;height:36px}.fmark i{font-style:normal;color:var(--primary)}
+.mascot{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:10px;margin-top:14px}.mascot img{width:72px;height:72px;border-radius:12px}
+.bb{border-top:1px solid var(--line);padding-top:12px;padding-bottom:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}.bb nav{flex-wrap:wrap;gap:16px}
+@media(max-width:900px){.fg{grid-template-columns:repeat(3,1fr)}.fg>div:first-child{grid-column:1/-1}}@media(max-width:640px){.fg{grid-template-columns:1fr}}
+#loader{position:fixed;inset:0;z-index:50;background:var(--canvas);display:grid;place-items:center}
+#loader div{width:72px;height:72px;border-radius:16px;background:linear-gradient(var(--soft),var(--soft)) 50%/14px 100% no-repeat,linear-gradient(var(--soft),var(--soft)) 50%/100% 14px no-repeat,var(--primary);animation:hop .6s infinite alternate}
+@keyframes hop{to{transform:translateY(-14px) rotate(8deg)}}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--canvas);padding:12px 20px;border-radius:999px;max-width:92vw;text-align:center}
+:root{--sb:#D9CCFF;--sbk:#573AFC}:root[data-theme=dark]{--sb:#3B2F75;--sbk:#9A7AFB}
+::-webkit-scrollbar{width:12px;height:12px}::-webkit-scrollbar-track{background:var(--deep);border-radius:999px}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--sbk),var(--sb));border-radius:999px;border:3px solid var(--deep)}::-webkit-scrollbar-thumb:hover{border-width:2px}
+@supports not selector(::-webkit-scrollbar){*{scrollbar-color:var(--sbk) var(--deep);scrollbar-width:thin}}
+@media(min-width:900px){.panel{max-height:min(640px,78vh);overflow-y:auto;overscroll-behavior:contain}}
+.any{width:36px;height:36px;border-radius:50%;border:2px dashed var(--primary);background:var(--surface);color:var(--primary);cursor:pointer;display:grid;place-items:center}
+#cp{position:fixed;z-index:30;width:280px;padding:16px;border:1px solid var(--line)}
+#sv{position:relative;height:150px;border-radius:16px;touch-action:none;cursor:crosshair}
+#hue{position:relative;height:18px;margin:16px 0;border-radius:999px;touch-action:none;cursor:pointer;background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)}
+.knob{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5);pointer-events:none}
+#hue .knob{top:50%}.cprow{display:flex;gap:10px;align-items:center}#cpsw{width:44px;height:44px;border-radius:16px;flex:none;border:1px solid var(--line2)}#cp input{min-height:44px;margin:0;padding:8px 10px;min-width:0;flex:1}#cp .btn{padding:0 14px}
+#linkbox{margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.stage{background:radial-gradient(circle at 50% 30%,#2d2346,#110d1c)}#hint{color:#E9E3FF}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;cursor:pointer;--p:85%}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:999px;background:linear-gradient(90deg,var(--primary) var(--p),var(--deep) var(--p));box-shadow:inset 2px 2px 5px var(--cd),inset -2px -2px 5px var(--cl)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:var(--surface);border:3px solid var(--primary);box-shadow:3px 3px 8px var(--cd)}
+input[type=range]::-moz-range-track{height:10px;border-radius:999px;background:var(--deep)}input[type=range]::-moz-range-progress{height:10px;border-radius:999px;background:var(--primary)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--surface);border:3px solid var(--primary)}
+</style>
+</head>
+<body>
+<div id="loader"><div></div></div>
+<svg hidden>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v11h14V10"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 1-1 1.7M12 17h.01"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S10 3 8 3.5 8 7 12 7zm0 0s2-4 4-3.500S16 7 12 7z"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5l5 5 5-5M4 21h16"/></symbol>
+<symbol id="redo" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.700L3 8M3 3v5h5"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 17V4m-5 5l5-5 5 5M4 21h16"/></symbol>
+</svg>
+
+<header id="hd"><div class="wrap">
+<a class="brand" href="https://wondermayank.in"><img src="/favicon.svg" alt=""><div><b>Wonder<i>Mayank</i></b><small>by wondermayank</small></div></a>
+<nav>
+<a class="hb h-lg" href="https://wondermayank.in" aria-label="Home"><svg class="i"><use href="#home"/></svg><span>Home</span></a>
+<a class="hb h-lg" href="#faq" aria-label="FAQ"><svg class="i"><use href="#help"/></svg><span>FAQ</span></a>
+<a class="hb" href="#studio" aria-label="New"><svg class="i"><use href="#spark"/></svg><span>New</span></a>
+<a class="hb h-md" href="https://wondermayank.in/contact" aria-label="Contact"><svg class="i"><use href="#mail"/></svg><span>Contact</span></a>
+<button class="hb" id="theme" aria-label="Toggle theme"><svg class="i"><use href="#moon"/></svg></button>
+<button class="hb" id="burger" aria-label="Menu" aria-expanded="false"><svg class="i"><use href="#bars"/></svg></button>
+</nav></div></header>
+<div id="menu" hidden><a href="https://wondermayank.in">Home</a><a href="#faq">FAQ</a><a href="https://wondermayank.in/contact">Contact</a><a href="https://mockup.wondermayank.in/gift">Gift wrap</a><a href="https://mockup.wondermayank.in/box">Blind box</a></div>
+
+<main>
+<section class="wrap hero" id="top">
+<div><h1>A mirror that <em>turns into your photo</em></h1>
+<p>Dark, glossy glass with soft lights. Press the button and the lights slide in from the corners and your photo glows through.</p>
+<div class="row"><a class="btn p" href="#studio"><svg class="i"><use href="#spark"/></svg>Make a mirror</a><a class="btn" href="https://mockup.wondermayank.in/gift">Gift wrap</a></div>
+<div class="stats"><div class="stat"><b>2</b>modes</div><div class="stat"><b>3</b>shapes</div><div class="stat"><b>Free</b>to share</div></div></div>
+<div class="shot"><img src="og-image.png" alt="A heart shaped magic mirror lit with warm lights showing a photo" width="1200" height="630"></div>
+</section>
+
+<section class="sec alt" id="studio"><div class="wrap">
+<h2 id="stitle">Your magic <em>mirror</em></h2>
+<p id="ssub">Drag to turn it and watch the reflections move. Press the round button on the base to switch the light on.</p>
+<div class="studio">
+<div class="card stage" id="stage">
+<canvas id="c" aria-label="3D magic mirror"></canvas>
+<div id="hint" aria-live="polite"></div>
+<div id="note" class="card" hidden></div>
+<div class="hud">
+<button class="btn p" id="power" aria-pressed="false"><svg class="i"><use href="#spark"/></svg><span>Light on</span></button>
+</div></div>
+
+<div class="card panel" id="panel">
+<h3>Mode</h3><div class="row" data-k="mode"></div>
+<h3>Shape</h3><div class="row" data-k="shape"></div>
+<h3>Light colour</h3><div class="row" data-k="light"></div>
+<h3>Brightness</h3><input type="range" id="bright" min="35" max="100" step="1" aria-label="Brightness">
+<h3>Frame colour</h3><div class="row" id="frames"></div>
+<h3>Your photo</h3>
+<div class="row" style="margin-bottom:10px"><input type="text" id="url" placeholder="Paste a photo link (https)" aria-label="Photo link" style="margin:0;flex:1;min-width:0"><button class="btn" id="load">Load</button></div>
+<div class="row"><label class="btn file"><svg class="i"><use href="#up"/></svg>Upload photo<input type="file" id="up" accept="image/*"></label><button class="chip" id="clear">Remove photo</button></div>
+<h3>Message</h3>
+<input type="text" id="to" maxlength="24" placeholder="To" aria-label="To">
+<input type="text" id="from" maxlength="24" placeholder="From" aria-label="From">
+<textarea id="msg" maxlength="200" placeholder="Message they see when the light is on" aria-label="Message"></textarea>
+<h3>Save and share</h3>
+<div class="row">
+<button class="btn p" id="share"><svg class="i"><use href="#link"/></svg>Share link</button>
+<button class="btn" id="file"><svg class="i"><use href="#down"/></svg>Gift file with photo</button>
+<button class="btn" id="png">Save picture</button>
+<button class="btn" id="save">Save design</button>
+</div><input type="text" id="linkbox" readonly hidden aria-label="Mirror link">
+</div>
+</div></div></section>
+
+<section class="sec" id="faq"><div class="wrap"><h2>Quick <em>questions</em></h2>
+<details><summary>What is the difference between 3D and Normal?</summary>3D shows rings of light going deep into the mirror, like the infinity mirrors in shops. Normal is flat, with one line of light around the photo.</details>
+<details><summary>Can I use a photo link?</summary>Yes, any https picture link that allows other sites to use it. If a link does not work, upload the photo instead. A share link carries the photo link, but not an uploaded photo.</details>
+<details><summary>How do I send an uploaded photo?</summary>Use "Gift file with photo". It saves one file with everything inside, and your friend just opens it.</details>
+<details><summary>Are my photos uploaded to a server?</summary>No. They stay in your browser, and inside the gift file if you make one.</details>
+</div></section>
+</main>
+
+<footer><div class="wrap fg">
+<div><div class="fmark"><img src="/favicon.svg" alt=""><span>Wonder<i>Mayank</i></span></div><p><b>Web Developer &amp; Creator</b></p><p style="font-weight:300;font-size:14px">Free project tools, vibecoding experiments and exam-prep resources for Indian students.</p>
+<a class="mascot" href="https://wondermayank.in/mascot/"><img src="https://wondermayank.in/mascot/duo-thumb.webp" alt=""><span><b>Meet Tiny &amp; Byte</b><br>Our mascots</span></a></div>
+<div><h3>Mockups</h3><ul><li><a href="https://mockup.wondermayank.in/gift">Gift wrap</a></li><li><a href="https://mockup.wondermayank.in/mirror">Magic mirror</a></li><li><a href="https://mockup.wondermayank.in/box">Blind box</a></li></ul></div>
+<div><h3>Support</h3><ul><li><a href="#faq">FAQ</a></li><li><a href="mailto:contact@wondermayank.indevs.in">Mail</a></li><li><a href="https://wondermayank.in/contact">Contact</a></li><li><a href="mailto:legal@wondermayank.in">Legal</a></li></ul></div>
+<div><h3>wondermayank</h3><ul><li><a href="https://wondermayank.in">Portfolio</a></li><li><a href="https://wondermayank.in/mascot/">Mascot</a></li></ul></div>
+</div><div class="wrap bb"><span>&copy; 2026 WonderMayank. All rights reserved.</span></div></footer>
+<div id="toast" role="status" hidden></div>
+<script id="giftdata" type="application/json">null</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+setTimeout(function(){$('loader').hidden=true},1500);
+$('theme').onclick=function(){var d=document.documentElement,v=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=v;document.querySelector('meta[name=theme-color]').content=v==='dark'?'#9A7AFB':'#573AFC';try{localStorage.setItem('theme',v)}catch(e){}};
+$('burger').onclick=function(){var m=$('menu');m.hidden=!m.hidden;this.setAttribute('aria-expanded',!m.hidden)};
+$('menu').onclick=function(){$('menu').hidden=true};
+var last=0;addEventListener('scroll',function(){$('hd').classList.toggle('off',scrollY>last&&scrollY>120);last=scrollY},{passive:true});
+})();
+</script>
+<script type="module">
+import * as THREE from 'three';
+const $=i=>document.getElementById(i),V2=THREE.Vector2;
+const OPT={mode:{'3d':'3D depth',flat:'Normal'},shape:{heart:'Heart',rect:'Rectangle',round:'Round'},light:{white:'Cool white',warm:'Warm white',both:'Both together'}};
+const FRAMES={'#F3EEE6':'Ivory','#16151C':'Black','#D4AF37':'Gold','#E8B4BC':'Rose','#8B5A3C':'Wood'};
+let S={shape:'heart',mode:'3d',light:'warm',bright:85,frame:'#F3EEE6',url:'',photo:'',to:'',from:'',msg:''};
+let received=false;
+const clean=o=>{if(!o||typeof o!=='object')return;
+ for(const k of['shape','mode','light'])if(typeof o[k]==='string'&&Object.hasOwn(OPT[k],o[k]))S[k]=o[k];
+ if(typeof o.frame==='string'&&/^#[0-9a-f]{6}$/i.test(o.frame))S.frame=o.frame.toUpperCase();
+ if(Number.isFinite(o.bright))S.bright=Math.max(35,Math.min(100,o.bright));
+ if(typeof o.url==='string'&&/^https:\/\//i.test(o.url)&&o.url.length<1500)S.url=o.url;
+ if(typeof o.photo==='string'&&o.photo.startsWith('data:image/'))S.photo=o.photo;
+ for(const k of['to','from','msg'])if(typeof o[k]==='string')S[k]=o[k].slice(0,200)};
+const toast=t=>{const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,4200)};
+const b64=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const unb64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)));
+try{const emb=JSON.parse($('giftdata').textContent);
+ if(emb){clean(emb);received=true}else if(location.hash.startsWith('#m=')){clean(JSON.parse(unb64(location.hash.slice(3))));received=true}
+ else clean(JSON.parse(localStorage.getItem('mirror-design')))}catch(e){}
+
+/* ---------- renderer, room reflections ---------- */
+const canvas=$('c'),R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.toneMapping=THREE.NeutralToneMapping;
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.1,100);
+function makeEnv(){const sc=new THREE.Scene(),mat=(c,i)=>new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(i),side:THREE.DoubleSide});
+ sc.add(new THREE.Mesh(new THREE.SphereGeometry(30,32,16),new THREE.MeshBasicMaterial({color:0x17122a,side:THREE.BackSide})));
+ const panel=(w,h,x,y,z,c,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),mat(c,i));m.position.set(x,y,z);m.lookAt(0,0,0);sc.add(m)};
+ panel(9,6,-10,5,9,'#ffffff',6);panel(3,10,11,2,7,'#ffd6a0',3);panel(14,1.6,0,10,0,'#ffffff',3);
+ let s=5;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+ for(let i=0;i<80;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.35+r()*.8,12,8),mat(new THREE.Color().setHSL(.07+r()*.05,.9,.6),4+r()*3));m.position.set((r()-.5)*30,-3+r()*13,8+r()*9);sc.add(m)}
+ const t=new THREE.PMREMGenerator(R).fromScene(sc,.02).texture;return t}
+scene.environment=makeEnv();scene.environmentIntensity=.9;
+scene.add(new THREE.HemisphereLight(0xffffff,0x4a3f6b,.5));
+const sun=new THREE.DirectionalLight(0xffffff,1.1);sun.position.set(3,6,5);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.camera.left=-4;sun.shadow.camera.right=4;sun.shadow.camera.top=4;sun.shadow.camera.bottom=-4;sun.shadow.bias=-.0005;scene.add(sun);
+const rig=new THREE.Group();scene.add(rig);
+
+/* ---------- outlines ---------- */
+const N=480;
+const resample=(pts,n)=>{const L=[0];for(let i=1;i<=pts.length;i++)L.push(L[i-1]+pts[i-1].distanceTo(pts[i%pts.length]));const T=L[L.length-1],out=[];let j=0;
+ for(let k=0;k<n;k++){const d=k/n*T;while(L[j+1]<d)j++;const a=pts[j%pts.length],b=pts[(j+1)%pts.length];out.push(a.clone().lerp(b,(d-L[j])/(L[j+1]-L[j]||1)))}return out};
+function outline(kind){let pts=[],corners=[];
+ if(kind==='heart'){for(let i=0;i<700;i++){const t=i/700*Math.PI*2;pts.push(new V2(16*Math.sin(t)**3,13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t)))}
+  const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y),cx=(Math.max(...xs)+Math.min(...xs))/2,cy=(Math.max(...ys)+Math.min(...ys))/2,k=2/(Math.max(...xs)-Math.min(...xs));
+  pts=pts.map(p=>new V2((p.x-cx)*k,(p.y-cy)*k));corners=[pts[0].clone(),pts[350].clone()]}
+ else if(kind==='rect'){const hw=.85,hh=1.1,r=.2;for(const[cx,cy,a0]of[[hw-r,-(hh-r),-90],[hw-r,hh-r,0],[-(hw-r),hh-r,90],[-(hw-r),-(hh-r),180]]){
+   for(let i=0;i<=10;i++){const a=(a0+i*9)*Math.PI/180;pts.push(new V2(cx+r*Math.cos(a),cy+r*Math.sin(a)))}const m=(a0+45)*Math.PI/180;corners.push(new V2(cx+r*Math.cos(m),cy+r*Math.sin(m)))}}
+ else{for(let i=0;i<360;i++){const t=i/360*Math.PI*2;pts.push(new V2(Math.cos(t),Math.sin(t)))}for(let k=0;k<4;k++){const a=Math.PI/4+k*Math.PI/2;corners.push(new V2(Math.cos(a),Math.sin(a)))}}
+ pts=resample(pts,N);const xs=pts.map(p=>p.x),ys=pts.map(p=>p.y);
+ return{pts,corners,minx:Math.min(...xs),maxx:Math.max(...xs),miny:Math.min(...ys),maxy:Math.max(...ys)}}
+const OUT={};for(const k of Object.keys(OPT.shape))OUT[k]=outline(k);
+
+/* ---------- LED dots (slide in from the corners) ---------- */
+const COOL=new THREE.Color(.86,.93,1),WARM=new THREE.Color(1,.72,.42);
+const U={uProg:{value:0},uPx:{value:1000},uSize:{value:.06},uTime:{value:0},uBright:{value:.85},uDecay:{value:1.1},uA:{value:COOL.clone()},uB:{value:COOL.clone()}};
+const ledMat=new THREE.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+ vertexShader:`attribute float aD;attribute float aRing;attribute float aM;uniform float uProg,uPx,uSize,uTime,uBright,uDecay;varying float vI;varying float vM;
+ void main(){vec4 mv=modelViewMatrix*vec4(position,1.);float th=aD*.7+aRing*.3;float lit=smoothstep(th,th+.12,uProg*1.12);
+  float tw=1.+.1*sin(uTime*2.6+aD*60.+aRing*7.);vI=lit*uBright*exp(-aRing*uDecay)*tw;vM=aM;gl_PointSize=uSize*uPx/-mv.z*(.65+.35*lit);gl_Position=projectionMatrix*mv;}`,
+ fragmentShader:`uniform vec3 uA;uniform vec3 uB;varying float vI;varying float vM;
+ void main(){float d=length(gl_PointCoord-.5);float a=exp(-d*d*30.)+.4*exp(-d*d*7.);if(vI<.002)discard;gl_FragColor=vec4(mix(uA,uB,vM)*vI*1.7,clamp(a,0.,1.));}`});
+
+/* ---------- photo ---------- */
+let imgEl=null;
+function loadPhoto(){return new Promise(res=>{const src=S.photo||S.url;if(!src){imgEl=null;return res()}const i=new Image();i.crossOrigin='anonymous';i.onload=()=>{imgEl=i;res()};
+ i.onerror=()=>{imgEl=null;if(S.url&&!S.photo)toast('That link does not let other sites use the picture. Please upload the photo instead.');res()};i.src=src})}
+function placeholder(){const c=document.createElement('canvas');c.width=c.height=800;const g=c.getContext('2d'),gr=g.createLinearGradient(0,0,800,800);gr.addColorStop(0,'#FFD1E1');gr.addColorStop(1,'#CDBBFF');g.fillStyle=gr;g.fillRect(0,0,800,800);
+ g.fillStyle='#fff';const x=400,y=330,s=150;g.beginPath();g.moveTo(x,y+s*.8);g.bezierCurveTo(x-s*1.6,y-s*.2,x-s*.5,y-s*1.2,x,y-s*.3);g.bezierCurveTo(x+s*.5,y-s*1.2,x+s*1.6,y-s*.2,x,y+s*.8);g.fill();
+ g.fillStyle='#4a3a7a';g.textAlign='center';g.font='700 70px Inter,sans-serif';g.fillText('Your photo',400,600);return c}
+
+/* ---------- build ---------- */
+let glass,sheen,photoMat,btn,btnHit,frameBottom=-1,tint=new THREE.Color(1,1,1),D=1.0;
+function disposeRig(){rig.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material&&o.material!==ledMat){const m=o.material;m.map&&m.map.dispose();m.dispose()}});rig.clear()}
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=true;rig.add(o);return o};
+function build(){
+ disposeRig();const o=OUT[S.shape],d3=S.mode==='3d',winS=.76,sc=(pts,k)=>pts.map(p=>p.clone().multiplyScalar(k));
+ const gold=S.frame==='#D4AF37',fm=new THREE.MeshPhysicalMaterial({color:S.frame,roughness:gold?.28:.38,metalness:gold?.95:.05,clearcoat:.8,clearcoatRoughness:.2});
+ /* frame */
+ const fs=new THREE.Shape(o.pts);fs.holes.push(new THREE.Path(sc(o.pts,winS)));
+ const fg=new THREE.ExtrudeGeometry(fs,{depth:.26,bevelEnabled:true,bevelThickness:.03,bevelSize:.025,bevelSegments:3,curveSegments:1});fg.translate(0,0,-.26);mesh(fg,fm);
+ /* dark mirror glass */
+ glass=mesh(new THREE.ShapeGeometry(new THREE.Shape(sc(o.pts,winS))),new THREE.MeshPhysicalMaterial({color:0x15171f,metalness:1,roughness:.03,clearcoat:1,clearcoatRoughness:.02,transparent:true,opacity:.97,envMapIntensity:3.2,depthWrite:false}),0,0,-.05);glass.renderOrder=2;glass.castShadow=false;
+ /* moving sheen streak */
+ const sc2=document.createElement('canvas');sc2.width=256;sc2.height=256;{const g=sc2.getContext('2d'),gr=g.createLinearGradient(0,0,256,256);gr.addColorStop(.30,'rgba(255,255,255,0)');gr.addColorStop(.42,'rgba(255,255,255,.55)');gr.addColorStop(.5,'rgba(255,255,255,.05)');gr.addColorStop(.58,'rgba(255,255,255,.3)');gr.addColorStop(.7,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,256,256)}
+ const st=new THREE.CanvasTexture(sc2);st.wrapS=st.wrapT=THREE.RepeatWrapping;const sg=new THREE.ShapeGeometry(new THREE.Shape(sc(o.pts,winS))),su=sg.attributes.uv,sp=sg.attributes.position;for(let i=0;i<sp.count;i++)su.setXY(i,(sp.getX(i)/winS-o.minx)/(o.maxx-o.minx),(sp.getY(i)/winS-o.miny)/(o.maxy-o.miny));
+ sheen=mesh(sg,new THREE.MeshBasicMaterial({map:st,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false,toneMapped:false}),0,0,-.045);sheen.renderOrder=3;sheen.castShadow=false;
+ /* LED dots */
+ const K=d3?14:1,n=d3?110:200,dots=resample(o.pts,n),dd=dots.map(p=>Math.min(...o.corners.map(c=>p.distanceTo(c)))),mx=Math.max(...dd);
+ const pos=[],aD=[],aR=[],aM=[];
+ for(let k=0;k<K;k++){const f=K>1?k/(K-1):0,s=d3?THREE.MathUtils.lerp(.72,.57,f):.72,z=-.07-(d3?D*f:0);dots.forEach((p,i)=>{pos.push(p.x*s,p.y*s,z);aD.push(dd[i]/mx);aR.push(f);aM.push(i%2)})}
+ const lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));lg.setAttribute('aD',new THREE.Float32BufferAttribute(aD,1));lg.setAttribute('aRing',new THREE.Float32BufferAttribute(aR,1));lg.setAttribute('aM',new THREE.Float32BufferAttribute(aM,1));
+ const pts=new THREE.Points(lg,ledMat);pts.frustumCulled=false;pts.renderOrder=1;rig.add(pts);
+ /* tunnel walls (3D only) */
+ if(d3){const a=sc(o.pts,.72),b=sc(o.pts,.57),za=-.07,zb=-.07-D,P=[];for(let i=0;i<N;i++){const j=(i+1)%N;P.push(a[i].x,a[i].y,za,a[j].x,a[j].y,za,b[i].x,b[i].y,zb,a[j].x,a[j].y,za,b[j].x,b[j].y,zb,b[i].x,b[i].y,zb)}
+  const wg=new THREE.BufferGeometry();wg.setAttribute('position',new THREE.Float32BufferAttribute(P,3));wg.computeVertexNormals();
+  mesh(wg,new THREE.MeshStandardMaterial({color:0x0a0b10,metalness:1,roughness:.14,side:THREE.DoubleSide,envMapIntensity:.8}),0,0,0).castShadow=false}
+ /* photo */
+ const ps=d3?.565:.765,pz=d3?-.07-D-.03:-.1,bw=o.maxx-o.minx,bh=o.maxy-o.miny,pg=new THREE.ShapeGeometry(new THREE.Shape(sc(o.pts,ps))),uv=pg.attributes.uv,pp=pg.attributes.position;
+ for(let i=0;i<pp.count;i++)uv.setXY(i,(pp.getX(i)/ps-o.minx)/bw,(pp.getY(i)/ps-o.miny)/bh);
+ const tex=imgEl?new THREE.Texture(imgEl):new THREE.CanvasTexture(placeholder());tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;tex.needsUpdate=true;
+ const ia=imgEl?imgEl.width/imgEl.height:1,sa=bw/bh;if(ia>sa){tex.repeat.x=sa/ia;tex.offset.x=(1-tex.repeat.x)/2}else{tex.repeat.y=ia/sa;tex.offset.y=(1-tex.repeat.y)/2}
+ photoMat=new THREE.MeshBasicMaterial({map:tex,toneMapped:false,color:0x000000});const ph=mesh(pg,photoMat,0,0,pz);ph.castShadow=false;
+ /* stand and button */
+ const hy=-o.miny;frameBottom=o.miny;const sm=new THREE.MeshPhysicalMaterial({color:S.frame,roughness:.4,metalness:gold?.9:.05,clearcoat:.6});
+ mesh(new THREE.BoxGeometry(.5,.34,.22),sm,0,o.miny-.12,-.13);
+ const base=mesh(new THREE.CylinderGeometry(.78,.84,.26,48),sm,0,o.miny-.42,-.13);base.receiveShadow=true;
+ btn=mesh(new THREE.CylinderGeometry(.11,.11,.07,32),new THREE.MeshStandardMaterial({color:0xf4f4f6,roughness:.3,emissive:0x000000}),0,o.miny-.42,.69);btn.rotation.x=Math.PI/2;
+ btnHit=new THREE.Mesh(new THREE.SphereGeometry(.26,8,6),new THREE.MeshBasicMaterial({visible:false}));btnHit.position.copy(btn.position);rig.add(btnHit);
+ const fl=new THREE.Mesh(new THREE.PlaneGeometry(14,14),new THREE.ShadowMaterial({opacity:.4}));fl.rotation.x=-Math.PI/2;fl.position.y=o.miny-.55;fl.receiveShadow=true;rig.add(fl);
+ setColours()}
+function setColours(){const a=S.light==='warm'?WARM:COOL,b=S.light==='white'?COOL:S.light==='warm'?WARM:WARM;U.uA.value.copy(a);U.uB.value.copy(S.light==='both'?WARM:a);if(S.light==='both')U.uA.value.copy(COOL);
+ tint.set(1,1,1).lerp(S.light==='warm'?WARM:S.light==='both'?new THREE.Color(1,.9,.8):COOL,.2)}
+
+/* ---------- state, animation ---------- */
+let on=false,prog=0,prev=performance.now(),rotY=-.3,rotX=.02,lastTouch=-9,drag=null;
+const ptr=new V2(),ray=new THREE.Raycaster();
+function ui(){$('power').setAttribute('aria-pressed',on);$('power').querySelector('span').textContent=on?'Light off':'Light on';
+ $('hint').textContent=on?'':'Press the round button on the base, or tap Light on'}
+function toggle(){on=!on;ui()}
+$('power').onclick=toggle;
+function hitBtn(e){const r=canvas.getBoundingClientRect();ptr.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ptr,cam);return ray.intersectObject(btnHit).length>0}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,moved:false};lastTouch=performance.now()/1000};
+canvas.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>3)drag.moved=true;rotY=Math.max(-1.1,Math.min(1.1,rotY+dx*.008));rotX=Math.max(-.2,Math.min(.35,rotX+dy*.004));drag.x=e.clientX;drag.y=e.clientY;lastTouch=performance.now()/1000};
+canvas.onpointerup=e=>{if(drag&&!drag.moved&&hitBtn(e))toggle();drag=null};canvas.onpointercancel=()=>drag=null;
+canvas.onpointermove=(f=>e=>{f(e);if(!drag)canvas.style.cursor=hitBtn(e)?'pointer':'grab'})(canvas.onpointermove);
+function size(){const w=canvas.clientWidth,h=canvas.clientHeight;if(!w)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();U.uPx.value=h*R.getPixelRatio()/(2*Math.tan(cam.fov*Math.PI/360))}
+new ResizeObserver(size).observe(canvas);
+R.setAnimationLoop(now=>{const dt=Math.min((now-prev)/1000,.05),T=now/1000;prev=now;
+ prog=THREE.MathUtils.clamp(prog+(on?dt/1.9:-dt/.7),0,1);const e=prog*prog*(3-2*prog);
+ U.uProg.value=prog;U.uTime.value=T;U.uBright.value=S.bright/100;
+ if(glass){sheen.material.opacity=.4*(1-e*.85);sheen.material.map.offset.x=-rotY*.5+Math.sin(T*.4)*.1;glass.material.opacity=.97-.86*e;photoMat.color.copy(tint).multiplyScalar(e*Math.min(1,S.bright/100+.1));
+  const c=btn.material;c.emissive.copy(S.light==='warm'?WARM:COOL).multiplyScalar(e*.8)}
+ if(T-lastTouch>3&&!drag){rotY+=((Math.sin(T*.45)*.3)-rotY)*dt*1.2;rotX+=(.02-rotX)*dt}
+ rig.rotation.set(rotX,rotY,0);
+ const hy=-(frameBottom),mid=(hy+frameBottom-.55)/2-.0,far=Math.max(1,1/cam.aspect)*(7.9+hy*.6);
+ cam.position.set(0,mid+.9,far);cam.lookAt(0,mid,0);
+ $('note').hidden=!(prog>.95&&(S.to||S.msg||S.from));
+ R.render(scene,cam)});
+
+/* ---------- controls ---------- */
+function chips(){document.querySelectorAll('[data-k]').forEach(box=>{const k=box.dataset.k;box.replaceChildren(...Object.entries(OPT[k]).map(([v,label])=>{const b=document.createElement('button');b.className='chip';b.textContent=label;b.setAttribute('aria-pressed',S[k]===v);
+  b.onclick=()=>{S[k]=v;chips();if(k==='light')setColours();else{build();if(on)prog=0}};return b}))});
+ $('frames').replaceChildren(...Object.entries(FRAMES).map(([v,label])=>{const b=document.createElement('button');b.className='sw';b.style.background=v;b.setAttribute('aria-label',label+' frame');b.setAttribute('aria-pressed',S.frame===v);b.onclick=()=>{S.frame=v;chips();build()};return b}));
+ $('bright').value=S.bright;$('bright').style.setProperty('--p',(S.bright-35)/65*100+'%')}
+$('bright').oninput=()=>{S.bright=+$('bright').value;$('bright').style.setProperty('--p',(S.bright-35)/65*100+'%')};
+for(const k of['to','from','msg']){$(k).value=S[k];$(k).oninput=()=>{S[k]=$(k).value;$('note').replaceChildren(...[S.to&&'Dear '+S.to+',',S.msg,S.from&&'From '+S.from].filter(Boolean).map(t=>{const p=document.createElement('p');p.textContent=t;return p}))}}
+$('to').oninput();
+$('url').value=S.url;
+$('load').onclick=async()=>{const u=$('url').value.trim();if(!/^https:\/\//i.test(u)){toast('Please paste a link that starts with https://');return}S.url=u;S.photo='';await loadPhoto();build();if(imgEl)toast('Photo loaded')};
+$('up').onchange=e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const url=URL.createObjectURL(f),i=new Image();
+ i.onload=async()=>{const s=Math.min(1,1100/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(url);S.photo=c.toDataURL('image/webp',.88);S.url='';$('url').value='';await loadPhoto();build();toast('Photo is in the mirror')};
+ i.onerror=()=>toast('That file could not be read as an image');i.src=url};
+$('clear').onclick=async()=>{S.photo=S.url='';$('url').value='';await loadPhoto();build()};
+const save=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+$('share').onclick=async()=>{const{photo,...rest}=S,url='https://mockup.wondermayank.in/mirror#m='+b64(JSON.stringify(rest));
+ if(photo)toast('An uploaded photo is not in the link. Use the gift file, or paste a photo link.');
+ try{if(navigator.share)await navigator.share({title:'A magic mirror for you',url});else{await navigator.clipboard.writeText(url);if(!photo)toast('Link copied')}}catch(e){if(e.name!=='AbortError'){const l=$('linkbox');l.hidden=false;l.value=url;l.select();toast('Copy the link from the box')}}};
+$('file').onclick=async()=>{let html;try{if(!location.protocol.startsWith('http'))throw 0;const r=await fetch(location.pathname);if(!r.ok)throw 0;html=await r.text()}catch(e){toast('Open the page from your website to make a gift file');return}
+ const data=JSON.stringify(S).replace(/</g,'\\u003c');
+ html=html.replace(/(<script id="giftdata" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+data+b).replace('<head>','<head>\n<base href="https://mockup.wondermayank.in/mirror/">');
+ save(new Blob([html],{type:'text/html'}),'magic mirror for you.html')};
+$('png').onclick=()=>{R.render(scene,cam);canvas.toBlob(b=>save(b,'my magic mirror.png'))};
+$('save').onclick=()=>{try{localStorage.setItem('mirror-design',JSON.stringify(S));toast('Design saved on this device')}catch(e){toast('Could not save. Remove the photo and try again.')}};
+
+await loadPhoto();chips();build();size();ui();
+if(received){$('panel').hidden=true;document.querySelector('.hero').hidden=true;document.querySelector('.studio').style.gridTemplateColumns='1fr';$('stitle').textContent='A magic mirror for you';$('ssub').textContent='Press the round button on the base to light it.'}
+$('loader').hidden=true;
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#m='))location.reload()});
+window.__mirror={toggle,state:()=>({on,prog}),setProg:p=>{prog=p;on=true;ui()}};
+
+</script>
+</body>
+</html>

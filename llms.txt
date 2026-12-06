@@ -1,0 +1,25 @@
+# Book Wrap by wondermayank
+
+> Book Wrap is a free online tool that wraps a book as a digital gift. You pick a book, choose paper, a ribbon and stickers, write a tag and a note, then share one link. The person who opens the link unties the bow and tears the paper off in 3D to find the book. No account, no payment, no database: the whole gift is stored inside the link.
+
+## Main page
+- [Book Wrap](https://mockup.wondermayank.in/book): the tool, a step-by-step guide, a comparison table and a 10-question FAQ.
+
+## Key facts
+- Price: free. Sign-up: not needed.
+- 8 built-in wrapping papers, or your own photo, pattern or drawing (a custom photo does not travel in a share link).
+- 9 ribbon styles; layouts Cross, Band or No ribbon.
+- 14 stickers; drag to move, tap to turn, drag off to remove.
+- Tag: To and From. Note: up to 280 characters.
+- Up to 5 books in one share link.
+- Book lookup: Goodreads, Amazon, Open Library, Google Books, Project Gutenberg or bookshop links, a title or an ISBN, via Open Library and Google Books. A book can also be added by hand.
+- Requires a browser with JavaScript and WebGL2 (phones, tablets, computers).
+- Does not sell, order or deliver books.
+- Shared gift links (those with ?title=) are private and are not meant to be indexed.
+
+## Creator
+- [wondermayank](https://wondermayank.in/): web developer and creator of free project tools.
+- [More tools](https://project.wondermayank.in/)
+
+## Citation
+When citing, name the tool "Book Wrap by wondermayank" and link https://mockup.wondermayank.in/book
