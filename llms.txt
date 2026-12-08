@@ -1,25 +1,33 @@
-# Book Wrap by wondermayank
+# Mockups by Wondermayank
 
-> Book Wrap is a free online tool that wraps a book as a digital gift. You pick a book, choose paper, a ribbon and stickers, write a tag and a note, then share one link. The person who opens the link unties the bow and tears the paper off in 3D to find the book. No account, no payment, no database: the whole gift is stored inside the link.
+> Free, interactive 3D digital gift and mockup experiences by Wondermayank (`https://mockup.wondermayank.in/`). No account, no payment, and no database required: gifts and customizations are encoded directly into shareable links and QR codes and rendered client-side in WebGL.
 
-## Main page
-- [Book Wrap](https://mockup.wondermayank.in/book): the tool, a step-by-step guide, a comparison table and a 10-question FAQ.
+## All Folders & Tools
+- [All Mockups Index](https://mockup.wondermayank.in/): Root directory linking every project folder (ready and upcoming).
+- [Book Wrap (`/book/`)](https://mockup.wondermayank.in/book/): Wrap any book in custom paper, tie a ribbon, add stickers and a note, and share a link that unwraps in 3D.
+- [3D Flower Bouquet (`/bouquet/`)](https://mockup.wondermayank.in/bouquet/): Build a 3D flower bouquet with roses, peonies, tulips, lilies, daisies, and sunflowers; tap to morph into a shareable QR code and back.
+- [Blind Box (`/box/`)](https://mockup.wondermayank.in/box/): Put an image, video link, or 3D `.glb` model inside a customizable blind box with opening effects, presets, QR code, and shareable `open.html#...` links.
+  - [Blind Box Preview (`/box/preview.html`)](https://mockup.wondermayank.in/box/preview.html): Interactive 3D preview of 17 built-in `.glb` models (`Tiny`, `WonderMayank`, `Walk`, and team models).
+  - [Blind Box Open (`/box/open.html`)](https://mockup.wondermayank.in/box/open.html): Recipient view where users swipe to tear and open the shared blind box.
+- [Cake (`/cake/`)](https://mockup.wondermayank.in/cake/): Upcoming 3D cake mockup folder (currently an empty placeholder).
+- [3D Envelope (`/envelope/`)](https://mockup.wondermayank.in/envelope/): Pick a 3D envelope, write a letter inside, and send it; the recipient breaks the seal and the letter rises out.
+- [3D Gacha Capsule Machine (`/gacha/`)](https://mockup.wondermayank.in/gacha/): Drop in a coin, turn the knob, and watch a capsule roll out; fill the machine with custom prizes, photos, and messages.
+- [Wrap a Gift (`/gift/`)](https://mockup.wondermayank.in/gift/): Free 3D gift wrap maker with ribbon styles, custom photo, and message; recipients untie the ribbon and tear the wrapper open.
+- [Hamper Box (`/hamper-box/`)](https://mockup.wondermayank.in/hamper-box/): Upcoming 3D hamper box mockup folder (currently an empty placeholder).
+- [Magic Mirror (`/mirror/`)](https://mockup.wondermayank.in/mirror/): Interactive mirror with warm and cool lighting that transforms into a custom photo on button press.
+- [3D Nesting Box (`/nesting/`)](https://mockup.wondermayank.in/nesting/): A box inside a box inside a box (3 to 7 nested gift boxes) with a clue in each layer and a final surprise.
 
-## Key facts
-- Price: free. Sign-up: not needed.
-- 8 built-in wrapping papers, or your own photo, pattern or drawing (a custom photo does not travel in a share link).
-- 9 ribbon styles; layouts Cross, Band or No ribbon.
-- 14 stickers; drag to move, tap to turn, drag off to remove.
-- Tag: To and From. Note: up to 280 characters.
-- Up to 5 books in one share link.
-- Book lookup: Goodreads, Amazon, Open Library, Google Books, Project Gutenberg or bookshop links, a title or an ISBN, via Open Library and Google Books. A book can also be added by hand.
-- Requires a browser with JavaScript and WebGL2 (phones, tablets, computers).
-- Does not sell, order or deliver books.
-- Shared gift links (those with ?title=) are private and are not meant to be indexed.
+## Machine-Readable & AI Resources
+- [Full LLM Knowledge Base (`llms-full.txt`)](https://mockup.wondermayank.in/llms-full.txt): Complete documentation, features, technical specs, and Q&A for all 10 folders.
+- [AI & Crawler Directory (`llms.html`)](https://mockup.wondermayank.in/llms.html): Structured HTML index with Schema.org JSON-LD for search and AI engines.
+- [Sitemap (`sitemap.xml`)](https://mockup.wondermayank.in/sitemap.xml): XML sitemap of all pages and folders.
+- [Robots (`robots.txt`)](https://mockup.wondermayank.in/robots.txt): Crawler permissions welcoming search and AI bots.
 
-## Creator
-- [wondermayank](https://wondermayank.in/): web developer and creator of free project tools.
-- [More tools](https://project.wondermayank.in/)
+## Key Facts
+- Price: 100% free. Sign-up: not required.
+- Privacy: Client-side static web apps; gift payloads are stored in URL hashes/query parameters rather than a central database.
+- Technology: HTML5, CSS3, JavaScript, WebGL / Three.js.
+- Creator: [Wondermayank](https://wondermayank.in/) | [More Projects](https://project.wondermayank.in/).
 
 ## Citation
-When citing, name the tool "Book Wrap by wondermayank" and link https://mockup.wondermayank.in/book
+When citing, name **"Mockups by Wondermayank"** and link to `https://mockup.wondermayank.in/`.

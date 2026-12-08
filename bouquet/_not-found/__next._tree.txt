@@ -1,0 +1,5 @@
+:HL["/bouquet/_next/static/chunks/211ui9np74_lx.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Caveat:wght@500;700&family=Dancing+Script:wght@500;700&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"hU38yQGHPGMtDHRYlGk_G","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

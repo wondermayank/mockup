@@ -1,0 +1,95 @@
+# Mockups by Wondermayank — Full AI & Developer Reference
+
+> Canonical URL: https://mockup.wondermayank.in/
+> Creator: Wondermayank (https://wondermayank.in/)
+> Ecosystem: https://project.wondermayank.in/ | https://thunderstudy.indevs.in/
+> Updated: 2026-12-08
+
+## 1. Overview
+Mockups by Wondermayank is a collection of free, browser-based interactive 3D gift and mockup tools. Users customize virtual gifts—books, bouquets, blind boxes, envelopes, gacha machines, wrapped presents, magic mirrors, and nesting boxes—and share them via a single URL or QR code. Recipients open, unwrap, tear, or interact with the 3D experience directly in their browser using WebGL, with no app install, sign-up, or payment.
+
+---
+
+## 2. Complete Folder Directory (All 10 Folders)
+
+### 2.1 `/book/` — Book Wrap
+- **URL:** `https://mockup.wondermayank.in/book/`
+- **Status:** Ready
+- **Summary:** Wrap any book in digital wrapping paper, tie a ribbon, add stickers, write a To/From tag and a 280-character note, and share one link.
+- **Key Features:**
+  - 8 built-in wrapping papers or custom photo/pattern/drawing.
+  - 9 ribbon styles (Cross, Band, or No ribbon layouts).
+  - 14 draggable, rotatable stickers.
+  - Up to 5 books per share link; supports lookup via Open Library, Google Books, ISBN, Goodreads, Amazon, Project Gutenberg, or manual entry.
+  - Note: Does not sell, order, or deliver physical books.
+
+### 2.2 `/bouquet/` — 3D Flower Bouquet with QR Code
+- **URL:** `https://mockup.wondermayank.in/bouquet/`
+- **Status:** Ready
+- **Summary:** Build a 3D flower bouquet using roses, peonies, tulips, lilies, daisies, and sunflowers. Tap the bouquet to morph it into a shareable QR code; tap the QR code and the flowers grow back.
+
+### 2.3 `/box/` — 3D Blind Box
+- **URL:** `https://mockup.wondermayank.in/box/`
+- **Preview URL:** `https://mockup.wondermayank.in/box/preview.html`
+- **Open URL:** `https://mockup.wondermayank.in/box/open.html#<payload>`
+- **Status:** Ready
+- **Summary:** Put an image, video link, or 3D `.glb` model inside a customizable blind box, configure box finish/art/color and opening effects (flash, rays, flare, stars, sparkles, shake, dust, wobble), and share via link or QR code.
+- **Key Features:**
+  - **3 Separate Pages Sharing `box.css` & `box.js`:** `index.html` (Make), `preview.html` (Model Preview), `open.html` (Recipient Open).
+  - **Media Inside:**
+    - **Image:** Supports both URL link and local file upload (compressed client-side to WebP data URL so it travels in the share link), plus optional **Image -> 3D** extrusion (Chrome, Gold, Rose, Matte, Neon, Glass) that also regenerates on the recipient side.
+    - **Video:** Supports direct video URL link (`.mp4`, `.webm`), encoded in the share link.
+    - **3D Model:** Supports `.glb` URL link or choosing from **17 built-in 3D models** (`Tiny`, `WonderMayank`, `Walk`, `Aahan`, `Aashi`, `Anamika`, `Bytes`, `Mahi`, `Nani`, `Pragya`, `Raj`, `Rohan`, `Rohit`, `Sara`, `Shruti`, `Sora`, `Tiny AI`).
+  - **Quick Presets:** `Tiny Mascot`, `Birthday`, `Holo Card`, `Minimal White`.
+  - **Sharing & Reveal:** Instant QR code generator with PNG download, `From` & `Note` reveal card when opened, **Replay** button, **Save snapshot** PNG download, and Light/Dark theme toggle.
+
+### 2.4 `/cake/` — Cake Mockup
+- **URL:** `https://mockup.wondermayank.in/cake/`
+- **Status:** Empty placeholder (Coming soon)
+- **Summary:** Reserved folder for an upcoming interactive 3D cake gift mockup.
+
+### 2.5 `/envelope/` — 3D Envelope
+- **URL:** `https://mockup.wondermayank.in/envelope/`
+- **Status:** Ready
+- **Summary:** Pick a 3D envelope, write a letter inside, and send the link. Recipients break the wax/paper seal and watch the letter rise out.
+
+### 2.6 `/gacha/` — 3D Gacha Capsule Machine
+- **URL:** `https://mockup.wondermayank.in/gacha/`
+- **Status:** Ready
+- **Summary:** Interactive 3D gacha machine where recipients drop in a coin, turn the knob, and watch a capsule roll out containing custom prizes, photos, and messages.
+
+### 2.7 `/gift/` — Wrap a Gift Online
+- **URL:** `https://mockup.wondermayank.in/gift/`
+- **Status:** Ready
+- **Summary:** Free 3D gift wrap maker featuring Cream, Maroon satin, or Burlap bow styles, custom photo, and personal message. Recipients untie the ribbon before tearing the wrapper open.
+
+### 2.8 `/hamper-box/` — Hamper Box Mockup
+- **URL:** `https://mockup.wondermayank.in/hamper-box/`
+- **Status:** Empty placeholder (Coming soon)
+- **Summary:** Reserved folder for an upcoming interactive 3D hamper box gift mockup.
+
+### 2.9 `/mirror/` — Magic Mirror
+- **URL:** `https://mockup.wondermayank.in/mirror/`
+- **Status:** Ready
+- **Summary:** A realistic 3D magic mirror with warm and cool lighting controls that reveals a custom photo when the user presses the button.
+
+### 2.10 `/nesting/` — 3D Nesting Box
+- **URL:** `https://mockup.wondermayank.in/nesting/`
+- **Status:** Ready
+- **Summary:** A box inside a box inside a box: pick 3 to 7 nested gift boxes, hide a clue inside each layer, and place a final surprise in the innermost box.
+
+---
+
+## 3. Frequently Asked Questions (AEO / GEO)
+
+**Q: Are Wondermayank Mockups free to use?**
+A: Yes. Every mockup tool on `https://mockup.wondermayank.in/` is 100% free with no sign-up, login, or subscription required.
+
+**Q: How are gifts shared without a server or account?**
+A: All customizations (box style, colors, links, notes, and compressed WebP images) are encoded directly into the shareable URL (or QR code) and decoded locally in the recipient's browser.
+
+**Q: What devices and browsers are supported?**
+A: Any modern desktop, tablet, or mobile browser with JavaScript and WebGL enabled (Chrome, Edge, Safari, Firefox).
+
+**Q: Who created Wondermayank Mockups?**
+A: Wondermayank (`https://wondermayank.in/`), creator of free web tools, 3D mockups, and ThunderStudy (`https://thunderstudy.indevs.in/`).
