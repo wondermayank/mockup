@@ -3,17 +3,17 @@
 > Free, interactive 3D digital gift and mockup experiences by Wondermayank (`https://mockup.wondermayank.in/`). No account, no payment, and no database required: gifts and customizations are encoded directly into shareable links and QR codes and rendered client-side in WebGL.
 
 ## All Folders & Tools
-- [All Mockups Index](https://mockup.wondermayank.in/): Root directory linking every project folder (ready and upcoming).
+- [All Mockups Index](https://mockup.wondermayank.in/): Root directory linking all 10 interactive 3D gift mockup tools.
 - [Book Wrap (`/book/`)](https://mockup.wondermayank.in/book/): Wrap any book in custom paper, tie a ribbon, add stickers and a note, and share a link that unwraps in 3D.
 - [3D Flower Bouquet (`/bouquet/`)](https://mockup.wondermayank.in/bouquet/): Build a 3D flower bouquet with roses, peonies, tulips, lilies, daisies, and sunflowers; tap to morph into a shareable QR code and back.
 - [Blind Box (`/box/`)](https://mockup.wondermayank.in/box/): Put an image, video link, or 3D `.glb` model inside a customizable blind box with opening effects, presets, QR code, and shareable `open.html#...` links.
   - [Blind Box Preview (`/box/preview.html`)](https://mockup.wondermayank.in/box/preview.html): Interactive 3D preview of 17 built-in `.glb` models (`Tiny`, `WonderMayank`, `Walk`, and team models).
   - [Blind Box Open (`/box/open.html`)](https://mockup.wondermayank.in/box/open.html): Recipient view where users swipe to tear and open the shared blind box.
-- [Cake (`/cake/`)](https://mockup.wondermayank.in/cake/): Upcoming 3D cake mockup folder (currently an empty placeholder).
+- [Layered Cake (`/cake/`)](https://mockup.wondermayank.in/cake/): Birthday, tiered, pinata, and cupcake cakes with custom photo, topper, candles, and a shareable link.
 - [3D Envelope (`/envelope/`)](https://mockup.wondermayank.in/envelope/): Pick a 3D envelope, write a letter inside, and send it; the recipient breaks the seal and the letter rises out.
 - [3D Gacha Capsule Machine (`/gacha/`)](https://mockup.wondermayank.in/gacha/): Drop in a coin, turn the knob, and watch a capsule roll out; fill the machine with custom prizes, photos, and messages.
 - [Wrap a Gift (`/gift/`)](https://mockup.wondermayank.in/gift/): Free 3D gift wrap maker with ribbon styles, custom photo, and message; recipients untie the ribbon and tear the wrapper open.
-- [Hamper Box (`/hamper-box/`)](https://mockup.wondermayank.in/hamper-box/): Upcoming 3D hamper box mockup folder (currently an empty placeholder).
+- [Gift Hamper (`/hamper/`)](https://mockup.wondermayank.in/hamper/): Pack a box, tray, or velvet jewellery case with skincare, sweets, a photo, and a note; recipients untie the ribbon and open each gift.
 - [Magic Mirror (`/mirror/`)](https://mockup.wondermayank.in/mirror/): Interactive mirror with warm and cool lighting that transforms into a custom photo on button press.
 - [3D Nesting Box (`/nesting/`)](https://mockup.wondermayank.in/nesting/): A box inside a box inside a box (3 to 7 nested gift boxes) with a clue in each layer and a final surprise.
 

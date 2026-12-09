@@ -9,7 +9,7 @@ document.documentElement.setAttribute('data-theme',t);
 var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='dark'?'#9A7AFB':'#573AFC');})();
 </script>
 <title>3D Gift Mockups &amp; Interactive Experiences | Wondermayank</title>
-<meta name="description" content="Free interactive 3D gift mockups by Wondermayank: Book Wrap, 3D Flower Bouquet with QR, Blind Box, 3D Envelope, Gacha Capsule Machine, Gift Wrap, Magic Mirror, Nesting Box, plus upcoming Cake and Hamper Box.">
+<meta name="description" content="Free interactive 3D gift mockups by Wondermayank: Book Wrap, 3D Flower Bouquet with QR, Blind Box, 3D Envelope, Gacha Capsule Machine, Gift Wrap, Magic Mirror, Nesting Box, Cake and Gift Hamper.">
 <meta name="keywords" content="3D gift mockup, blind box maker, book wrap online, 3D flower bouquet QR, 3D envelope, gacha capsule machine, nesting box, magic mirror, wondermayank">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Wondermayank">
@@ -29,12 +29,12 @@ var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='da
 <meta property="og:url" content="https://mockup.wondermayank.in/">
 <meta property="og:title" content="3D Gift Mockups &amp; Interactive Experiences | Wondermayank">
 <meta property="og:description" content="Free interactive 3D gift mockups: Book Wrap, Flower Bouquet, Blind Box, Envelope, Gacha Machine, Gift Wrap, Magic Mirror, and Nesting Box. No sign-up required.">
-<meta property="og:image" content="https://mockup.wondermayank.in/box/assets/sleeve-cute.webp">
+<meta property="og:image" content="https://mockup.wondermayank.in/hamper/og-image.png">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="3D Gift Mockups &amp; Interactive Experiences | Wondermayank">
 <meta name="twitter:description" content="Free browser-based 3D gift mockups you can customize and share via link or QR code.">
-<meta name="twitter:image" content="https://mockup.wondermayank.in/box/assets/sleeve-cute.webp">
+<meta name="twitter:image" content="https://mockup.wondermayank.in/hamper/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,11 +76,11 @@ var m=document.getElementById('metaTheme');if(m)m.setAttribute('content',t==='da
         { "@type": "ListItem", "position": 1, "name": "Book Wrap", "url": "https://mockup.wondermayank.in/book/", "description": "Wrap any book in paper, tie a ribbon, add stickers and a note, and share one link that unwraps in 3D." },
         { "@type": "ListItem", "position": 2, "name": "3D Flower Bouquet with QR Code", "url": "https://mockup.wondermayank.in/bouquet/", "description": "Build a 3D flower bouquet that morphs into a shareable QR code and back." },
         { "@type": "ListItem", "position": 3, "name": "3D Blind Box", "url": "https://mockup.wondermayank.in/box/", "description": "Put an image, video link, or 3D GLB model inside a blind box with presets, effects, QR code, and shareable link." },
-        { "@type": "ListItem", "position": 4, "name": "Cake Mockup", "url": "https://mockup.wondermayank.in/cake/", "description": "Upcoming 3D cake mockup folder (empty placeholder)." },
+        { "@type": "ListItem", "position": 4, "name": "Layered Cake", "url": "https://mockup.wondermayank.in/cake/", "description": "Birthday, tiered, pinata and cupcake cakes with photo, topper, candles and a share link." },
         { "@type": "ListItem", "position": 5, "name": "3D Envelope", "url": "https://mockup.wondermayank.in/envelope/", "description": "Pick a 3D envelope, write a letter inside, and send it; recipients break the seal to reveal the letter." },
         { "@type": "ListItem", "position": 6, "name": "3D Gacha Capsule Machine", "url": "https://mockup.wondermayank.in/gacha/", "description": "Drop in a coin, turn the knob, and watch a capsule roll out with custom prizes and messages." },
         { "@type": "ListItem", "position": 7, "name": "Wrap a Gift Online", "url": "https://mockup.wondermayank.in/gift/", "description": "Free 3D gift wrap maker where recipients untie the ribbon and tear the wrapper open." },
-        { "@type": "ListItem", "position": 8, "name": "Hamper Box Mockup", "url": "https://mockup.wondermayank.in/hamper-box/", "description": "Upcoming 3D hamper box mockup folder (empty placeholder)." },
+        { "@type": "ListItem", "position": 8, "name": "Gift Hamper", "url": "https://mockup.wondermayank.in/hamper/", "description": "Pack a 3D gift hamper in a box, tray or velvet case, add a photo and a note, and share the link." },
         { "@type": "ListItem", "position": 9, "name": "Magic Mirror", "url": "https://mockup.wondermayank.in/mirror/", "description": "Realistic 3D magic mirror with warm and cool lights that turns into your photo." },
         { "@type": "ListItem", "position": 10, "name": "3D Nesting Box", "url": "https://mockup.wondermayank.in/nesting/", "description": "Pick 3 to 7 nested gift boxes, hide a clue in each one, and put a surprise in the last." }
       ]
@@ -189,9 +189,53 @@ footer{border-top:1px solid var(--hairline);padding:24px 0;text-align:center;fon
 footer .foot-links{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 footer a{color:var(--primary);font-weight:600}
 footer a:hover{text-decoration:underline}
+
+/* ---- zigzag showcase, neumorphic frames and motion ---- */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--primary);transform-origin:0 50%;transform:scaleX(0);z-index:50}
+main{overflow-x:clip}
+main::before,main::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none}
+main::before{width:360px;height:360px;top:40px;left:-80px;background:var(--primary-soft);animation:drift 16s ease-in-out infinite alternate}
+main::after{width:300px;height:300px;top:900px;right:-70px;background:var(--primary-soft);animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(60px,70px) scale(1.15)}}
+.hero>*{opacity:0;transform:translateY(18px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1{animation-delay:.08s}.hero p{animation-delay:.2s}.hero .hero-count{animation-delay:.32s}
+@keyframes up{to{opacity:1;transform:none}}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero-count{display:inline-flex;gap:10px;margin-top:22px}
+.hero-count span{padding:10px 16px;border-radius:var(--radius-pill);background:var(--surface);color:var(--ink);font-size:13px;font-weight:600;box-shadow:var(--e-sm)}
+.hero-count b{color:var(--primary)}
+.zig{display:grid;gap:clamp(40px,7vw,84px);margin-top:12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.row.rev .detail{order:2}.row.rev .shot{order:1}
+.detail{position:relative;opacity:0;transform:translateX(-52px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.shot{opacity:0;transform:translateX(52px) scale(.97);transition:opacity .9s ease .12s,transform 1s cubic-bezier(.2,.8,.2,1) .12s;display:block}
+.row.rev .detail{transform:translateX(52px)}.row.rev .shot{transform:translateX(-52px) scale(.97)}
+.row.in .detail,.row.in .shot{opacity:1;transform:none}
+.num{display:block;font-size:clamp(56px,9vw,96px);font-weight:700;line-height:1;letter-spacing:-3px;color:transparent;-webkit-text-stroke:2px var(--primary-soft);margin-bottom:6px}
+.detail h2{margin:0 0 12px;font-size:clamp(24px,3.4vw,34px);color:var(--ink);letter-spacing:-.5px;line-height:1.15}
+.detail p{margin:0 0 22px;font-size:16px;line-height:1.65;color:var(--body-c);max-width:46ch}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:var(--radius-pill);background:var(--primary);color:var(--on-primary);font-weight:700;font-size:15px;box-shadow:var(--e-sm);transition:transform .2s ease,background .2s ease}
+.go svg{width:18px;height:18px;transition:transform .2s ease}
+.go:hover{background:var(--primary-active);transform:translateY(-2px)}.go:hover svg{transform:translateX(4px)}.go:active{transform:scale(.97)}
+.path{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);padding:8px 14px;border-radius:var(--radius-pill);background:var(--canvas-deep);box-shadow:inset 2px 2px 5px var(--clay-dark),inset -2px -2px 5px var(--clay-light)}
+.frame{padding:14px;border-radius:34px;background:var(--surface);border:1px solid var(--hairline);box-shadow:var(--e-md);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease}
+.well{position:relative;aspect-ratio:1200/630;border-radius:24px;overflow:hidden;background:var(--canvas-deep);box-shadow:inset 6px 6px 14px var(--clay-dark),inset -6px -6px 14px var(--clay-light)}
+.well img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:cover;border-radius:18px;transition:transform .6s cubic-bezier(.2,.8,.2,1);animation:float 6s ease-in-out infinite}
+.row:nth-child(even) .well img{animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.shot:hover .frame{transform:translateY(-8px) rotate(-.6deg);box-shadow:10px 12px 24px var(--clay-dark),-8px -8px 18px var(--clay-light)}
+.row.rev .shot:hover .frame{transform:translateY(-8px) rotate(.6deg)}
+.shot:hover .well img{transform:scale(1.05);animation-play-state:paused}
+.ph{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:72px;font-weight:700;color:var(--primary)}
+.frame.miss .ph{display:flex}.frame.miss img{display:none}
+.shot:focus-visible,.go:focus-visible{outline:3px solid var(--primary);outline-offset:4px;border-radius:34px}
+@media(max-width:820px){.row{grid-template-columns:1fr;gap:22px}.row .shot,.row.rev .shot{order:1}.row .detail,.row.rev .detail{order:2}.detail,.row.rev .detail{transform:translateY(34px)}.shot,.row.rev .shot{transform:translateY(34px) scale(.97)}.num{font-size:56px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.detail,.shot,.hero>*{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="./">
@@ -211,101 +255,102 @@ footer a:hover{text-decoration:underline}
 <main>
   <div class="wrap">
     <div class="hero">
-      <span class="badge">Wondermayank</span>
-      <h1>Interactive 3D Gift Mockups</h1>
-      <p>Free, no-signup 3D gift experiences you can customize in your browser and share as a link or QR code. All 10 folders are listed below.</p>
+      <h1>Interactive <em>3D gift</em> mockups</h1>
+      <p>Free, no-signup 3D gift experiences you can customize in your browser and share as a link or QR code. All 10 mockups are below.</p>
+      <div class="hero-count"><span><b>10</b> mockups</span><span><b>0</b> sign-ups</span><span><b>100%</b> free</span></div>
     </div>
 
-    <div class="grid">
-      <a class="card" href="./book/">
-        <div>
-          <div class="card-top"><span class="card-icon">B</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Book Wrap</h2>
-          <p class="card-desc">Wrap any book in paper, tie a ribbon, add stickers and a note, and share one link that unwraps in 3D.</p>
+    <div class="zig">
+      <article class="row">
+        <div class="detail">
+          <span class="num" aria-hidden="true">01</span>
+          <h2>Book Wrap</h2>
+          <p>Wrap any book in paper, tie a ribbon, add stickers and a note, and share one link that unwraps in 3D.</p>
+          <div class="meta"><a class="go" href="./book/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/book/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/book/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./bouquet/">
-        <div>
-          <div class="card-top"><span class="card-icon">B</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">3D Flower Bouquet</h2>
-          <p class="card-desc">Build a 3D bouquet with roses, peonies, tulips, lilies, daisies, and sunflowers that morphs into a QR code.</p>
+        <a class="shot" href="./book/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./book/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">B</span></div></div></a>
+      </article>
+      <article class="row rev">
+        <div class="detail">
+          <span class="num" aria-hidden="true">02</span>
+          <h2>3D Flower Bouquet</h2>
+          <p>Build a 3D bouquet with roses, peonies, tulips, lilies, daisies and sunflowers that morphs into a QR code and back.</p>
+          <div class="meta"><a class="go" href="./bouquet/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/bouquet/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/bouquet/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./box/">
-        <div>
-          <div class="card-top"><span class="card-icon">B</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Blind Box</h2>
-          <p class="card-desc">Put an image, video link, or 3D .glb model inside a customizable blind box with presets, QR code, and effects.</p>
+        <a class="shot" href="./bouquet/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./bouquet/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">B</span></div></div></a>
+      </article>
+      <article class="row">
+        <div class="detail">
+          <span class="num" aria-hidden="true">03</span>
+          <h2>Blind Box</h2>
+          <p>Put an image, video link or 3D .glb model inside a customizable blind box with presets, QR code and effects.</p>
+          <div class="meta"><a class="go" href="./box/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/box/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/box/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./cake/">
-        <div>
-          <div class="card-top"><span class="card-icon">C</span><span class="pill empty">Empty</span></div>
-          <h2 style="margin-top:12px">Cake</h2>
-          <p class="card-desc">Upcoming 3D cake gift mockup folder (empty placeholder).</p>
+        <a class="shot" href="./box/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./box/og-image.png|./box/assets/sleeve-cute.webp" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">B</span></div></div></a>
+      </article>
+      <article class="row rev">
+        <div class="detail">
+          <span class="num" aria-hidden="true">04</span>
+          <h2>Layered Cake</h2>
+          <p>Pick a birthday cake, tiers, pinata or cupcakes, add a photo and a topper, then blow the candles or cut a slice.</p>
+          <div class="meta"><a class="go" href="./cake/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/cake/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/cake/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./envelope/">
-        <div>
-          <div class="card-top"><span class="card-icon">E</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">3D Envelope</h2>
-          <p class="card-desc">Pick a 3D envelope, write a letter inside, and send it; recipients break the seal and the letter rises out.</p>
+        <a class="shot" href="./cake/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./cake/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">C</span></div></div></a>
+      </article>
+      <article class="row">
+        <div class="detail">
+          <span class="num" aria-hidden="true">05</span>
+          <h2>3D Envelope</h2>
+          <p>Pick a 3D envelope, write a letter inside and send it. Your friend breaks the seal and the letter rises out.</p>
+          <div class="meta"><a class="go" href="./envelope/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/envelope/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/envelope/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./gacha/">
-        <div>
-          <div class="card-top"><span class="card-icon">G</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Gacha Machine</h2>
-          <p class="card-desc">Drop in a coin, turn the knob, and watch a 3D capsule roll out with your custom prizes, photos, and notes.</p>
+        <a class="shot" href="./envelope/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./envelope/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">E</span></div></div></a>
+      </article>
+      <article class="row rev">
+        <div class="detail">
+          <span class="num" aria-hidden="true">06</span>
+          <h2>Gacha Machine</h2>
+          <p>Drop in a coin, turn the knob and watch a 3D capsule roll out with your custom prizes, photos and notes.</p>
+          <div class="meta"><a class="go" href="./gacha/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/gacha/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/gacha/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./gift/">
-        <div>
-          <div class="card-top"><span class="card-icon">G</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Gift Wrap</h2>
-          <p class="card-desc">Free 3D gift wrap maker where your friend unties the ribbon before tearing the wrapper open.</p>
+        <a class="shot" href="./gacha/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./gacha/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">G</span></div></div></a>
+      </article>
+      <article class="row">
+        <div class="detail">
+          <span class="num" aria-hidden="true">07</span>
+          <h2>Gift Wrap</h2>
+          <p>Free 3D gift wrap maker where your friend unties the ribbon before tearing the wrapper open.</p>
+          <div class="meta"><a class="go" href="./gift/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/gift/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/gift/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./hamper-box/">
-        <div>
-          <div class="card-top"><span class="card-icon">H</span><span class="pill empty">Empty</span></div>
-          <h2 style="margin-top:12px">Hamper Box</h2>
-          <p class="card-desc">Upcoming 3D hamper box gift mockup folder (empty placeholder).</p>
+        <a class="shot" href="./gift/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./gift/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">G</span></div></div></a>
+      </article>
+      <article class="row rev">
+        <div class="detail">
+          <span class="num" aria-hidden="true">08</span>
+          <h2>Gift Hamper</h2>
+          <p>Pack a box, tray or velvet jewellery case with skincare, sweets, a photo and a note. Your friend unties the ribbon and opens each gift.</p>
+          <div class="meta"><a class="go" href="./hamper/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/hamper/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/hamper-box/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./mirror/">
-        <div>
-          <div class="card-top"><span class="card-icon">M</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Magic Mirror</h2>
-          <p class="card-desc">Realistic 3D magic mirror with warm and cool lights that turns into your custom photo on button press.</p>
+        <a class="shot" href="./hamper/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./hamper/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">H</span></div></div></a>
+      </article>
+      <article class="row">
+        <div class="detail">
+          <span class="num" aria-hidden="true">09</span>
+          <h2>Magic Mirror</h2>
+          <p>Realistic 3D magic mirror with warm and cool lights that turns into your custom photo on a button press.</p>
+          <div class="meta"><a class="go" href="./mirror/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/mirror/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/mirror/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
-
-      <a class="card" href="./nesting/">
-        <div>
-          <div class="card-top"><span class="card-icon">N</span><span class="pill">Ready</span></div>
-          <h2 style="margin-top:12px">Nesting Box</h2>
-          <p class="card-desc">Pick 3 to 7 nested 3D gift boxes, hide a clue in each layer, and put a final surprise in the last box.</p>
+        <a class="shot" href="./mirror/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./mirror/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">M</span></div></div></a>
+      </article>
+      <article class="row rev">
+        <div class="detail">
+          <span class="num" aria-hidden="true">10</span>
+          <h2>Nesting Box</h2>
+          <p>Pick 3 to 7 nested 3D gift boxes, hide a clue in each layer and put a final surprise in the last box.</p>
+          <div class="meta"><a class="go" href="./nesting/">Open <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="path">/nesting/</span></div>
         </div>
-        <div class="card-foot"><span class="card-path">/nesting/</span><span class="card-go">Open &rarr;</span></div>
-      </a>
+        <a class="shot" href="./nesting/" tabindex="-1" aria-hidden="true"><div class="frame"><div class="well"><img alt="" data-srcs="./nesting/og-image.png" width="1200" height="630" loading="lazy" decoding="async"><span class="ph">N</span></div></div></a>
+      </article>
     </div>
 
     <section class="faq" aria-labelledby="faqTitle">
@@ -353,6 +398,22 @@ footer a:hover{text-decoration:underline}
     try{localStorage.setItem('theme',next);}catch(e){}
     sync();
   });
+})();
+
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('.well img').forEach(function(img){
+    var list=img.dataset.srcs.split('|'),i=0,frame=img.closest('.frame');
+    function next(){if(i<list.length){img.src=list[i++];}else{frame.classList.add('miss');}}
+    img.addEventListener('error',next);next();
+  });
+  var rows=document.querySelectorAll('.row');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+    rows.forEach(function(r){io.observe(r);});
+  }else rows.forEach(function(r){r.classList.add('in');});
 })();
 </script>
 </body>

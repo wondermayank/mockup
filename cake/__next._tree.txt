@@ -1,0 +1,7 @@
+:HL["/cake/_next/static/chunks/1edx3oqnjy512.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Caveat:wght@500;700&family=Dancing+Script:wght@500;700&display=swap","style"]
+:HL["/cake/og-image.png","image"]
+:HL["/favicon.svg","image"]
+:HL["https://wondermayank.in/mascot/duo-thumb.webp","image"]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"-RZMLOLHFWZdEFfc6Ljl6","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

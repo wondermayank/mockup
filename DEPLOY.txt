@@ -1,6 +1,0 @@
-BOOK WRAP (clay UI + SEO/AEO/GEO) - by wondermayank
-Upload so these URLs work:
-  /book              -> book/index.html  (papers, flowers and og-image.png sit next to it in /book/)
-  /favicon.svg, /robots.txt, /sitemap.xml, /llms.txt, /site.webmanifest  -> root of mockup.wondermayank.in
-If the subdomain root already has its own robots.txt / sitemap.xml, merge the lines instead of replacing.
-Shared gift links (?title=...) are set to noindex on purpose (they are private surprises).

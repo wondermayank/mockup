@@ -1,12 +1,13 @@
 # Mockups by Wondermayank — Full AI & Developer Reference
 
 > Canonical URL: https://mockup.wondermayank.in/
+> Source Repository: https://github.com/wondermayank/mockup (MIT License)
 > Creator: Wondermayank (https://wondermayank.in/)
 > Ecosystem: https://project.wondermayank.in/ | https://thunderstudy.indevs.in/
-> Updated: 2026-12-08
+> Updated: 2026-12-09
 
 ## 1. Overview
-Mockups by Wondermayank is a collection of free, browser-based interactive 3D gift and mockup tools. Users customize virtual gifts—books, bouquets, blind boxes, envelopes, gacha machines, wrapped presents, magic mirrors, and nesting boxes—and share them via a single URL or QR code. Recipients open, unwrap, tear, or interact with the 3D experience directly in their browser using WebGL, with no app install, sign-up, or payment.
+Mockups by Wondermayank is a collection of free, open-source (MIT), browser-based interactive 3D gift and mockup tools. Users customize virtual gifts—books, bouquets, blind boxes, layered cakes, envelopes, gacha machines, wrapped presents, gift hampers, magic mirrors, and nesting boxes—and share them via a single URL or QR code. Recipients open, unwrap, tear, blow out candles, or interact with the 3D experience directly in their browser using WebGL, with no app install, sign-up, or payment.
 
 ---
 
@@ -43,10 +44,10 @@ Mockups by Wondermayank is a collection of free, browser-based interactive 3D gi
   - **Quick Presets:** `Tiny Mascot`, `Birthday`, `Holo Card`, `Minimal White`.
   - **Sharing & Reveal:** Instant QR code generator with PNG download, `From` & `Note` reveal card when opened, **Replay** button, **Save snapshot** PNG download, and Light/Dark theme toggle.
 
-### 2.4 `/cake/` — Cake Mockup
+### 2.4 `/cake/` — Layered Cake
 - **URL:** `https://mockup.wondermayank.in/cake/`
-- **Status:** Empty placeholder (Coming soon)
-- **Summary:** Reserved folder for an upcoming interactive 3D cake gift mockup.
+- **Status:** Ready
+- **Summary:** Interactive 3D layered cake maker supporting birthday, tiered, pinata, and cupcake cakes with custom photo, topper, candles, and a shareable link.
 
 ### 2.5 `/envelope/` — 3D Envelope
 - **URL:** `https://mockup.wondermayank.in/envelope/`
@@ -63,10 +64,10 @@ Mockups by Wondermayank is a collection of free, browser-based interactive 3D gi
 - **Status:** Ready
 - **Summary:** Free 3D gift wrap maker featuring Cream, Maroon satin, or Burlap bow styles, custom photo, and personal message. Recipients untie the ribbon before tearing the wrapper open.
 
-### 2.8 `/hamper-box/` — Hamper Box Mockup
-- **URL:** `https://mockup.wondermayank.in/hamper-box/`
-- **Status:** Empty placeholder (Coming soon)
-- **Summary:** Reserved folder for an upcoming interactive 3D hamper box gift mockup.
+### 2.8 `/hamper/` — Gift Hamper
+- **URL:** `https://mockup.wondermayank.in/hamper/`
+- **Status:** Ready
+- **Summary:** Pack a box, tray, or velvet jewellery case with skincare, sweets, accessories, a custom photo, and a personal note. Recipients untie the ribbon and open each gift inside in 3D.
 
 ### 2.9 `/mirror/` — Magic Mirror
 - **URL:** `https://mockup.wondermayank.in/mirror/`
