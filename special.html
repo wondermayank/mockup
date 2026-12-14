@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prateek, please wait</title>
+<meta name="claude:search" content="A soft clay-style page in blue and white for Prateek. It says please wait, the page opens on 15 December at 5 PM, and a WhatsApp message will be sent at 5 PM. Shows a countdown. Like a claymorphism waiting or countdown page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light;--blue:#2f6fed;--soft:#dbe8ff;--white:#ffffff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}
+body{background:var(--soft);color:var(--blue);font-family:"Trebuchet MS",system-ui,-apple-system,sans-serif;display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}
+.card{background:var(--white);max-width:350px;width:100%;padding:30px 22px;border-radius:40px;text-align:center;
+box-shadow:12px 12px 24px rgba(47,111,237,.28),-10px -10px 22px #ffffff,inset -6px -6px 12px rgba(47,111,237,.10),inset 6px 6px 12px #ffffff}
+.icon{width:86px;height:86px;margin:0 auto 14px;border-radius:50%;background:var(--blue);color:var(--white);font-size:42px;display:flex;align-items:center;justify-content:center;
+box-shadow:8px 8px 16px rgba(47,111,237,.35),-6px -6px 12px #ffffff,inset -5px -5px 10px rgba(0,0,0,.18),inset 5px 5px 10px rgba(255,255,255,.35)}
+h1{font-size:26px;margin:6px 0 10px}
+p{font-size:17px;line-height:1.5;margin:8px 0}
+.pill{background:var(--soft);border-radius:26px;padding:14px 12px;margin-top:16px;
+box-shadow:inset 5px 5px 10px rgba(47,111,237,.22),inset -5px -5px 10px #ffffff}
+.pill small{display:block;font-size:14px;opacity:.8}
+#timer{font-size:28px;font-weight:700;letter-spacing:1px;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="icon" id="icon">⏳</div>
+  <h1 id="title">Prateek, please wait</h1>
+  <p id="msg">This page will open on 15 December at 5 PM.</p>
+  <p id="wa">We will send a message to your WhatsApp number at 5 PM.</p>
+  <div class="pill" id="pill"><small>Opens in</small><div id="timer"></div></div>
+</div>
+<script>
+(function(){
+  var open=new Date(2026,11,15,17,0,0,0);
+  var icon=document.getElementById('icon'),title=document.getElementById('title'),
+      msg=document.getElementById('msg'),wa=document.getElementById('wa'),
+      pill=document.getElementById('pill'),timer=document.getElementById('timer');
+  function pad(n){return n<10?'0'+n:''+n;}
+  function tick(){
+    var now=new Date();
+    if(now>=open){
+      icon.textContent='✨';
+      title.textContent='Thank you for waiting, Prateek';
+      msg.textContent='The page is now open.';
+      wa.style.display='none';pill.style.display='none';
+      return;
+    }
+    var s=Math.floor((open-now)/1000),d=Math.floor(s/86400);s%=86400;
+    timer.textContent=(d>0?d+'d ':'')+pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
